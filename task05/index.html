@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anaïs Benikken - Informaticienne & Footballeuse</title>
+  <!-- Google Fonts & Materialize -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+  <style>
+    body { background-color: #f5f5f5; }
+    header { background-color: #1976d2; color: white; padding: 30px 0; text-align: center; }
+    header h3 { margin: 0; }
+    header h5 { margin: 5px 0 0; font-weight: 300; }
+    .profile-pic { width: 150px; height: 150px; object-fit: cover; border-radius: 50%; margin: 15px auto; display: block; }
+    .section-title { margin: 40px 0 20px; text-align: center; }
+    .card { cursor: pointer; }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h3>BENIKKEN Anaïs</h3>
+    <h5>Informaticienne & Footballeuse</h5>
+  </header>
+
+  <div class="container">
+
+    <!-- About Me -->
+    <h4 class="section-title">About me</h4>
+    <div class="row">
+
+      <!-- Story -->
+      <div class="col s12 m4">
+        <h5>Story</h5>
+        <p>
+          Je m'appelle Anaïs Benikken, étudiante en développement logiciel à Epitech.  
+          Je suis passionnée par la création de sites modernes et accessibles.  
+          En parallèle, je suis <b>capitaine de mon équipe de football à Marcq</b> et <b>coach des petites catégories</b>.  
+          Le sport m’a appris la rigueur, l’esprit d’équipe et la gestion des responsabilités.
+        </p>
+        <div class="card">
+          <div class="card-image">
+            <img src="images/photo_foot_1.jpeg" alt=" en match de foot">
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-image">
+            <img src="images/photo_foot_2.jpeg" alt=" en match de foot">
+          </div>
+        </div>
+      </div>
+
+      <!-- Profil -->
+      <div class="col s12 m4">
+        <h5>Profil</h5>
+        <div class="card blue white-text center-align">
+          <div class="card-content">
+            <img src="images/photo_pro.jpeg" alt="Photo professionnelle Anaïs" class="profile-pic">
+            <p>
+              Étudiante en développement logiciel, motivée et curieuse, toujours prête à relever de nouveaux défis techniques et sportifs.
+            </p>
+          </div>
+          <div class="card-action">
+            <a href="https://github.com/" target="_blank" class="white-text">GitHub</a>
+            <a href="https://www.linkedin.com/" target="_blank" class="white-text">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skills -->
+      <div class="col s12 m4">
+        <h5>Skills</h5>
+        <table class="highlight">
+          <thead>
+            <tr>
+              <th>Technologie</th>
+              <th>Commentaire</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Java</td><td>Programmation orientée objet, projets backend</td></tr>
+            <tr><td>JavaScript</td><td>Front-end et logique applicative</td></tr>
+            <tr><td>Spring Boot</td><td>Développement d’API REST et backends</td></tr>
+            <tr><td>PHP</td><td>Applications web, bases solides</td></tr>
+            <tr><td>HTML</td><td>Maîtrisé, structure sémantique</td></tr>
+            <tr><td>CSS</td><td>Bon niveau, mise en page responsive</td></tr>
+            <tr><td>Node.js</td><td>Développement côté serveur en JavaScript</td></tr>
+            <tr><td>Python</td><td>Scripts, data et prototypage rapide</td></tr>
+            <tr><td>C</td><td>Bas niveau, gestion mémoire, algo</td></tr>
+            <tr><td>C++</td><td>POO avancée, applications complexes</td></tr>
+            <tr><td>SQL</td><td>Gestion de bases de données relationnelles</td></tr>
+            <tr><td>Git / GitHub</td><td>Collaboration et gestion de versions</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Portfolio -->
+    <h4 class="section-title">Portfolio</h4>
+    <div class="row">
+
+      <!-- Jeu de l'oie -->
+      <div class="col s12 m4">
+        <div class="card modal-trigger" data-target="modal-jeu">
+          <div class="card-image">
+            <img src="images/jeu_de_loie.png" alt="Projet Jeu de l'oie">
+          </div>
+          <div class="card-content center"><p>Jeu de l'oie</p></div>
+        </div>
+      </div>
+
+      <!-- Pandemic -->
+      <div class="col s12 m4">
+        <div class="card modal-trigger" data-target="modal-pandemic">
+          <div class="card-image">
+            <img src="images/pandemic_programme.jpeg" alt="Projet Pandemic">
+          </div>
+          <div class="card-content center"><p>Pandemic programme</p></div>
+        </div>
+      </div>
+
+      <!-- Online shop -->
+      <div class="col s12 m4">
+        <div class="card modal-trigger" data-target="modal-shop">
+          <div class="card-image">
+            <img src="images/online_shop.jpeg" alt="Projet Online shop">
+          </div>
+          <div class="card-content center"><p>Boutique en ligne</p></div>
+        </div>
+      </div>
+
+      <!-- Tir à l'arc -->
+      <div class="col s12 m4">
+        <div class="card modal-trigger" data-target="modal-arc">
+          <div class="card-image">
+            <img src="images/tir_a_l_arc.jpeg" alt="Projet Tir à l'arc">
+          </div>
+          <div class="card-content center"><p>Tir à l'arc</p></div>
+        </div>
+      </div>
+
+      <!-- Hangman -->
+      <div class="col s12 m4">
+        <div class="card modal-trigger" data-target="modal-hangman">
+          <div class="card-image">
+            <img src="images/hangman.jpeg" alt="Projet Hangman">
+          </div>
+          <div class="card-content center"><p>Hangman</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Last Projects -->
+    <h4 class="section-title">Last projects</h4>
+    <div class="row">
+      <div class="col s12 m6">
+        <div class="card">
+          <div class="card-image">
+            <img src="images/online_shop.jpeg" alt="Projet boutique en ligne">
+          </div>
+          <div class="card-content center"><p>Boutique en ligne</p></div>
+        </div>
+      </div>
+      <div class="col s12 m6">
+        <div class="card">
+          <div class="card-image">
+            <img src="images/pandemic_programme.jpeg" alt="Projet Pandemic programme">
+          </div>
+          <div class="card-content center"><p>Pandemic programme</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact -->
+    <h4 class="section-title">Contact</h4>
+    <div class="row">
+      <form class="col s12">
+        <div class="row">
+          <div class="input-field col s6">
+            <input id="lastname" type="text" required>
+            <label for="lastname">Nom</label>
+          </div>
+          <div class="input-field col s6">
+            <input id="firstname" type="text" required>
+            <label for="firstname">Prénom</label>
+          </div>
+        </div>
+        <div class="row">
+          <div class="input-field col s12">
+            <input id="email" type="email" required>
+            <label for="email">Email</label>
+          </div>
+        </div>
+        <div class="row">
+          <div class="input-field col s12">
+            <textarea id="message" class="materialize-textarea" required></textarea>
+            <label for="message">Votre message</label>
+          </div>
+        </div>
+        <div class="center">
+          <button class="btn blue waves-effect waves-light" type="submit">
+            Envoyer <i class="material-icons right">send</i>
+          </button>
+        </div>
+      </form>
+    </div>
+
+  </div>
+
+  <!-- Modals Descriptions -->
+  <div id="modal-jeu" class="modal">
+    <div class="modal-content">
+      <h5>Jeu de l'oie</h5>
+      <p>Un jeu classique revisité en version numérique, où le joueur avance selon les dés et affronte des mini-défis amusants.</p>
+    </div>
+  </div>
+
+  <div id="modal-pandemic" class="modal">
+    <div class="modal-content">
+      <h5>Pandemic programme</h5>
+      <p>Une simulation de pandémie permettant de comprendre la propagation d’un virus et les stratégies pour l'éradiquer.</p>
+    </div>
+  </div>
+
+  <div id="modal-shop" class="modal">
+    <div class="modal-content">
+      <h5>Boutique en ligne</h5>
+      <p>Un projet e-commerce avec gestion de produits, panier et système de paiement simulé.</p>
+    </div>
+  </div>
+
+  <div id="modal-arc" class="modal">
+    <div class="modal-content">
+      <h5>Tir à l'arc</h5>
+      <p>Un petit jeu où l’utilisateur tire des flèches sur des oiseaux afin de les atteindre avec précision.</p>
+    </div>
+  </div>
+
+  <div id="modal-hangman" class="modal">
+    <div class="modal-content">
+      <h5>Hangman</h5>
+      <p>Une version interactive du jeu du pendu où l’utilisateur doit trouver le mot avant que le pendu ne soit complété.</p>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      var elems = document.querySelectorAll('.modal');
+      M.Modal.init(elems);
+    });
+  </script>
+</body>
+</html>

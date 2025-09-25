@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    background: #eee;
+    font-family: Arial, sans-serif;
+}
+
+/* Conteneur tablette */
+.container {
+    width: 100%;
+    max-width: 1024px;
+    margin: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 colonnes */
+    grid-gap: 10px;
+}
+
+/* Taille par défaut des blocs */
+.container div {
+    height: 150px;
+}
+
+/* Couleurs */
+.blue   { background: #3498db; }  /* bleu clair */
+.green  { background: #2ecc71; }  /* vert */
+.yellow { background: #f1c40f; }  /* jaune */
+.purple { background: #8e44ad; }  /* violet */
+.red    { background: #e74c3c; }  /* rouge */
+
+/* Placement spécifique */
+.blue {
+    grid-column: span 1; /* occupe 1 colonne */
+    height: 100px;       /* plus petit que les autres */
+}
+
+.green {
+    grid-column: span 2; /* occupe toute la largeur */
+}
+
+.yellow {
+    grid-column: span 1; /* côte à côte */
+}
+
+.purple {
+    grid-column: span 1; /* côte à côte */
+}
+
+.red {
+    grid-column: span 2; /* occupe toute la largeur */
+}
